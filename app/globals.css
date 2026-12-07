@@ -1,0 +1,14 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { background:#16110E; color:#FFF8EA; -webkit-tap-highlight-color: transparent; scroll-behavior:smooth; }
+body { font-family: var(--font-body), system-ui, sans-serif; min-height:100dvh; overscroll-behavior-y:none; }
+.scrollbar-none::-webkit-scrollbar{display:none}.scrollbar-none{scrollbar-width:none}
+@keyframes spin-spit { to { transform: rotateY(360deg) } }
+.spit { animation: spin-spit 9s linear infinite; transform-style: preserve-3d; }
+@keyframes marquee { to { transform: translateX(-50%) } }
+.marquee { animation: marquee 28s linear infinite; width:max-content }
+@keyframes steam { 0%{ transform:translateY(0) scaleX(1); opacity:0 } 20%{opacity:.55} 100%{ transform:translateY(-70px) scaleX(1.8); opacity:0 } }
+.steam { animation: steam 3.2s ease-out infinite }
+@keyframes glow { 0%,100%{ box-shadow:0 0 0 0 rgba(242,164,19,.45) } 50%{ box-shadow:0 0 0 14px rgba(242,164,19,0) } }
+.glow { animation: glow 2.4s ease-out infinite }
+@media (prefers-reduced-motion: reduce){ .spit,.marquee,.steam,.glow{animation:none} html{scroll-behavior:auto} }
+:focus-visible { outline:2px solid #F2A413; outline-offset:2px }
