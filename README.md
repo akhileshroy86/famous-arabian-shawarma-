@@ -8,6 +8,7 @@ npm run typecheck
 ```
 - Public menu and restaurant review links: `/`
 - Menu availability controls: `/admin` (HTTP Basic auth)
+- Live Google reviews and guest-posted photos use SerpApi. Set `SERPAPI_API_KEY` in `.env.local`; keep this server-side key out of client code and source control.
 
 ## Why it's fast
 - The menu is server-rendered, so first paint has real data.
