@@ -13,6 +13,7 @@ const GOOGLE_REVIEWS_URL = "https://www.google.com/maps/place/Famous+Arabian+Sha
 const REVIEWS = [
   { name: "Zomato", detail: "See what guests are saying", href: "https://zomato.onelink.me/xqzv/qo3ca1mj", style: "border-[#e23744]/40 from-[#e23744]/20 to-[#e23744]/5" },
   { name: "Google Reviews", detail: "Latest reviews and guest-posted photos", href: GOOGLE_REVIEWS_URL, style: "border-[#4285f4]/40 from-[#4285f4]/20 to-[#34a853]/5" },
+  { name: "Instagram", detail: "Follow shaw.armalover7 for updates", href: "https://www.instagram.com/shaw.armalover7?evlk=b3IweG56bWF5eDU3", style: "border-[#e1306c]/40 from-[#833ab4]/20 via-[#fd1d1d]/10 to-[#fcb045]/5" },
 ];
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -167,7 +168,7 @@ export default function HomeClient({ menu: initial, cats }: { menu: MenuItem[]; 
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-saffron">Good food travels by word of mouth</p>
             <h2 id="reviews-title" className="mt-1 font-display text-2xl font-extrabold md:text-3xl">Google reviews from our guests</h2>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {REVIEWS.map((review) => (
               <a key={review.name} href={review.href} target="_blank" rel="noopener noreferrer"
                 className={`group flex items-center justify-between gap-4 rounded-2xl border bg-gradient-to-r p-4 transition hover:-translate-y-0.5 hover:shadow-lg ${review.style}`}>
